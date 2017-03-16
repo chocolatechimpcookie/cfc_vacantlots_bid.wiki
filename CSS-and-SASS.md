@@ -1,0 +1,1 @@
+Sass allows you to programmatically create css file. This is useful when your site gets larger and more complex. You can have variables, nesting, and do math. Here's the [guide](http://sass-lang.com/guide)
