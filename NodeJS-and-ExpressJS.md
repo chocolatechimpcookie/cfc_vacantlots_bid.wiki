@@ -8,3 +8,6 @@ ExpressJS is a framework that makes it easier to use nodeJS for web development.
 ### Serving data
 [Here](http://stackoverflow.com/questions/18042087/getting-data-from-node-js-file-and-displaying-it-in-html-js-page) is a stack-exchange answer for sending data.
 
+### Clean Node discussion
+[Here](https://nodeschool.io/#workshopper-list) This is a school approach.
+
