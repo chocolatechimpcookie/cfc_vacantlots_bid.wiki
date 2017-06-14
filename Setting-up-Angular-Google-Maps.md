@@ -22,3 +22,5 @@ $scope.markerOptions = {draggable: true};
 ## Streetview
 This can be useful for adding information about the properties. Google maps has a [streetViewPanorama object](https://developers.google.com/maps/documentation/javascript/reference#StreetViewPanorama) that we could use. Here is 
 a stack-exchange [post](http://stackoverflow.com/questions/3198415/using-google-street-view-with-a-marker-how-do-i-point-the-pov-at-a-marker) with a working example.
+
+To get the location of the marker you can make http request: https://developers.google.com/maps/documentation/streetview/metadata
