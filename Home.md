@@ -1,6 +1,6 @@
 Welcome to the cfc_vacantlots_bid wiki!
 
-'''suggestion for style guides
+**Suggestions for style guides**
 [node.js] https://github.com/felixge/node-style-guide
 
 
