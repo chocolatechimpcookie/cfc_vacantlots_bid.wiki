@@ -1,4 +1,5 @@
 NodeJS is javascript that you can use on the backend. You can use it to write a server.
+We are using 7.10.1.
 
 ExpressJS is a framework that makes it easier to use nodeJS for web development.
 
